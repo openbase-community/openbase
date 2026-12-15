@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from multi.app_api import list_project_repo_names
+from openbase_coder_cli.services.multi_api import list_project_repo_names
 
 
 def multi_repo_names(directory: str | Path) -> list[str]:

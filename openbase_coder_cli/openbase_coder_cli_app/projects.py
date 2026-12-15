@@ -10,7 +10,6 @@ from concurrent.futures import Future, ThreadPoolExecutor, wait
 from pathlib import Path
 from typing import Any
 
-from multi.app_api import get_project_status, get_project_subrepos, get_repo_diff
 from rest_framework import status
 from rest_framework.decorators import api_view
 from rest_framework.response import Response
@@ -21,6 +20,11 @@ from openbase_coder_cli.services.fleet_aggregation import (
     FLEET_SCOPE_PARAM,
     FLEET_SCOPE_VALUE,
     fleet_recent_projects,
+)
+from openbase_coder_cli.services.multi_api import (
+    get_project_status,
+    get_project_subrepos,
+    get_repo_diff,
 )
 from openbase_coder_cli.thread_sync.projects import (
     get_recent_projects as _get_recent_projects,

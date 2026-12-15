@@ -1,7 +1,6 @@
 from __future__ import annotations
 
 import json
-import os
 import shutil
 import subprocess
 from pathlib import Path
@@ -10,7 +9,10 @@ from typing import Any
 from openbase_coder_cli.services.console_settings import (
     get_featured_template_prompt_dismissed,
 )
-from openbase_coder_cli.services.installation import InstallationConfig
+from openbase_coder_cli.services.tool_binaries import (
+    preferred_tool_binary_candidates,
+    resolve_tool_binary,
+)
 
 BOILERSYNC_TIMEOUT_SECONDS = 30
 BOILERSYNC_CLONE_TIMEOUT_SECONDS = 120
@@ -191,41 +193,8 @@ def run_boilersync_json(boilersync_bin: str, *args: str) -> dict[str, Any]:
 
 
 def resolve_boilersync_binary() -> str | None:
-    for candidate in preferred_boilersync_binary_candidates():
-        if candidate.is_file() and os.access(candidate, os.X_OK):
-            return str(candidate)
-    return shutil.which("boilersync")
+    return resolve_tool_binary("boilersync")
 
 
 def preferred_boilersync_binary_candidates() -> list[Path]:
-    candidates: list[Path] = []
-
-    if InstallationConfig.exists():
-        try:
-            workspace = Path(InstallationConfig.load().workspace_path)
-        except (OSError, ValueError, TypeError):
-            workspace = None
-        if workspace is not None:
-            candidates.extend(
-                [
-                    workspace / ".venv" / "bin" / "boilersync",
-                    workspace / "cli" / ".venv" / "bin" / "boilersync",
-                ]
-            )
-
-    candidates.extend(
-        [
-            Path.home() / ".local" / "bin" / "boilersync",
-            Path("/opt/homebrew/bin/boilersync"),
-            Path("/usr/local/bin/boilersync"),
-        ]
-    )
-
-    deduped: list[Path] = []
-    seen: set[Path] = set()
-    for candidate in candidates:
-        if candidate in seen:
-            continue
-        deduped.append(candidate)
-        seen.add(candidate)
-    return deduped
+    return preferred_tool_binary_candidates("boilersync")

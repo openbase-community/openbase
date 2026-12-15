@@ -7,20 +7,20 @@ resolution-markers = [
 ]
 
 [options]
-exclude-newer = "2026-10-03T17:12:20.864899Z"
+exclude-newer = "2026-12-08T16:18:30.427941Z"
 exclude-newer-span = "P1W"
 
 [options.exclude-newer-package]
-livekit-agents = { timestamp = "2026-10-07T17:12:20.864909Z", span = "P3D" }
-livekit-plugins-deepgram = { timestamp = "2026-10-07T17:12:20.86491Z", span = "P3D" }
-claude-agent-sdk = { timestamp = "2026-10-10T16:12:20.864903Z", span = "PT1H" }
-multi-workspace = { timestamp = "2026-10-10T16:12:20.864908Z", span = "PT1H" }
-livekit-plugins-openai = { timestamp = "2026-10-07T17:12:20.86491Z", span = "P3D" }
-livekit-plugins-turn-detector = { timestamp = "2026-10-07T17:12:20.864911Z", span = "P3D" }
-livekit-plugins-silero = { timestamp = "2026-10-07T17:12:20.86491Z", span = "P3D" }
-livekit-plugins-cartesia = { timestamp = "2026-10-07T17:12:20.86491Z", span = "P3D" }
-livekit-plugins-assemblyai = { timestamp = "2026-10-07T17:12:20.864909Z", span = "P3D" }
-super-agents = { timestamp = "2026-10-10T16:12:20.864909Z", span = "PT1H" }
+livekit-agents = { timestamp = "2026-12-12T16:18:30.429123Z", span = "P3D" }
+livekit-plugins-deepgram = { timestamp = "2026-12-12T16:18:30.429124Z", span = "P3D" }
+claude-agent-sdk = { timestamp = "2026-12-15T15:18:30.428209Z", span = "PT1H" }
+multi-workspace = { timestamp = "2026-12-15T15:18:30.429123Z", span = "PT1H" }
+livekit-plugins-openai = { timestamp = "2026-12-12T16:18:30.429125Z", span = "P3D" }
+livekit-plugins-turn-detector = { timestamp = "2026-12-12T16:18:30.429125Z", span = "P3D" }
+livekit-plugins-silero = { timestamp = "2026-12-12T16:18:30.429125Z", span = "P3D" }
+livekit-plugins-cartesia = { timestamp = "2026-12-12T16:18:30.429124Z", span = "P3D" }
+livekit-plugins-assemblyai = { timestamp = "2026-12-12T16:18:30.429124Z", span = "P3D" }
+super-agents = { timestamp = "2026-12-15T15:18:30.429123Z", span = "PT1H" }
 
 [[package]]
 name = "acme"
@@ -864,30 +864,6 @@ source = { registry = "https://pypi.org/simple" }
 sdist = { url = "https://files.pythonhosted.org/packages/d5/8d/1c51c094345df128ca4a990d633fe1a0ff28726c9e6b3c41ba65087bba1d/fsspec-2026.4.0.tar.gz", hash = "sha256:301d8ac70ae90ef3ad05dcf94d6c3754a097f9b5fe4667d2787aa359ec7df7e4", size = 312760, upload-time = "2026-04-29T20:42:38.635Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/d5/0c/043d5e551459da400957a1395e0febbf771446ff34291afcbe3d8be2a279/fsspec-2026.4.0-py3-none-any.whl", hash = "sha256:11ef7bb35dab8a394fde6e608221d5cf3e8499401c249bebaeaad760a1a8dec2", size = 203402, upload-time = "2026-04-29T20:42:36.842Z" },
-]
-
-[[package]]
-name = "gitdb"
-version = "4.0.12"
-source = { registry = "https://pypi.org/simple" }
-dependencies = [
-    { name = "smmap" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/72/94/63b0fc47eb32792c7ba1fe1b694daec9a63620db1e313033d18140c2320a/gitdb-4.0.12.tar.gz", hash = "sha256:5ef71f855d191a3326fcfbc0d5da835f26b13fbcba60c32c21091c349ffdb571", size = 394684, upload-time = "2025-01-02T07:20:46.413Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/a0/61/5c78b91c3143ed5c14207f463aecfc8f9dbb5092fb2869baf37c273b2705/gitdb-4.0.12-py3-none-any.whl", hash = "sha256:67073e15955400952c6565cc3e707c554a4eea2e428946f7a4c162fab9bd9bcf", size = 62794, upload-time = "2025-01-02T07:20:43.624Z" },
-]
-
-[[package]]
-name = "gitpython"
-version = "3.1.50"
-source = { registry = "https://pypi.org/simple" }
-dependencies = [
-    { name = "gitdb" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/33/f6/354ae6491228b5eb40e10d89c4d13c651fe1cf7556e35ebdded50cff57ce/gitpython-3.1.50.tar.gz", hash = "sha256:80da2d12504d52e1f998772dc5baf6e553f8d2fcfe1fcc226c9d9a2ee3372dcc", size = 219798, upload-time = "2026-05-06T04:01:26.571Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/20/7a/1c6e3562dfd8950adbb11ffbc65d21e7c89d01a6e4f137fa981056de25c5/gitpython-3.1.50-py3-none-any.whl", hash = "sha256:d352abe2908d07355014abdd21ddf798c2a961469239afec4962e9da884858f9", size = 212507, upload-time = "2026-05-06T04:01:23.799Z" },
 ]
 
 [[package]]
@@ -1899,16 +1875,15 @@ wheels = [
 
 [[package]]
 name = "multi-workspace"
-version = "3.2.18"
+version = "4.0.4"
 source = { registry = "https://pypi.org/simple" }
-dependencies = [
-    { name = "click" },
-    { name = "gitpython" },
-    { name = "pyyaml" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/a2/2e/8f90b0b3f563872a108cc3a050ca680cefb341211becc01bf84153d583cb/multi_workspace-3.2.18.tar.gz", hash = "sha256:550946dc02ec771fc075e50c611c63631fce35966e476b7e6188eee4ee367b66", size = 50600, upload-time = "2026-09-02T17:06:16.962Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/94/79/edc7e9ca3088586941f4f742b1e80972328a971a6c9f3c8717e35b7ca27a/multi_workspace-4.0.4.tar.gz", hash = "sha256:f56e8aaf82f4636932566a3678331b2cfb4da886ec050ce0b32ec34101961a51", size = 114423, upload-time = "2026-12-15T15:17:03.659Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/bb/6c/e9b3563603733051ef57479bfefaa8e0fa9f96bdeb8d82a87b7b65f37f5b/multi_workspace-3.2.18-py3-none-any.whl", hash = "sha256:8493aba17db172c2bbb30bcbfaac828b0ab0e2910df7c58d67fe9ae534b4abd7", size = 68651, upload-time = "2026-09-02T17:06:15.675Z" },
+    { url = "https://files.pythonhosted.org/packages/08/0c/67721dc542355ab6c2dad156a07e2f9332f1cd5a1c9112466e8c3b5bd8f0/multi_workspace-4.0.4-py3-none-macosx_10_12_x86_64.whl", hash = "sha256:7b92a394861b2d513038f3f0cc5b348e70f2ab5fa3e79b98db557bab98b7d040", size = 1224110, upload-time = "2026-12-15T15:16:56.878Z" },
+    { url = "https://files.pythonhosted.org/packages/e4/ce/9f6e747d92c45d86c27b70fcfc2c2d658894801e2905572a648d2c796497/multi_workspace-4.0.4-py3-none-macosx_11_0_arm64.whl", hash = "sha256:f0f8ec72c25d1581e2e444ea3fac34cfca669fc00a4ba401aa0501d61ab878c9", size = 1164430, upload-time = "2026-12-15T15:16:58.637Z" },
+    { url = "https://files.pythonhosted.org/packages/ea/1b/54113f306c7ddec4c4fe155bed5dd56284051ffd3d23b6213098e504c1df/multi_workspace-4.0.4-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:13b312a2a576881d10cf9291fed2ea67dc484fd90881eba73dca7497ee1629e6", size = 1193391, upload-time = "2026-12-15T15:16:59.791Z" },
+    { url = "https://files.pythonhosted.org/packages/d4/0d/d335cd501c66edb743bebb9cdb2fcc8152ba1cbf2893a12d7421af039f86/multi_workspace-4.0.4-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:d97a20f6dd10f1df7d3441cd4b3a4ea26b97378ada8948b672bace0374d601d7", size = 1264702, upload-time = "2026-12-15T15:17:01.194Z" },
+    { url = "https://files.pythonhosted.org/packages/76/fd/4e5125e702085572fc184755ab9277aa2a768f2fec61e6efa039962d0ad8/multi_workspace-4.0.4-py3-none-win_amd64.whl", hash = "sha256:a3d12d14e530208b4da52f18d230e60cb582c7f527a18c981285c7308ad9ea48", size = 1224970, upload-time = "2026-12-15T15:17:02.501Z" },
 ]
 
 [[package]]
@@ -2398,7 +2373,7 @@ requires-dist = [
     { name = "livekit-plugins-noise-cancellation", specifier = ">=0.2.5" },
     { name = "livekit-plugins-openai", specifier = "==1.8.4" },
     { name = "mlx-whisper", marker = "extra == 'local-audio'", specifier = ">=0.4.3" },
-    { name = "multi-workspace", specifier = ">=3.2.18" },
+    { name = "multi-workspace", specifier = ">=4.0.4" },
     { name = "numpy", specifier = ">=2.3.0" },
     { name = "openai", specifier = ">=2.50" },
     { name = "psutil", specifier = ">=6.1.0" },
@@ -3463,15 +3438,6 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/c5/65/3ada667d32675399001bf022ad3d9f3989b57101351ebc71d6fbe2384634/smart_open-7.6.1.tar.gz", hash = "sha256:4347996e7ba21db7cd1e059632e0b30395407e4f6c660d2ddffc8f2a9ae5f990", size = 54754, upload-time = "2026-05-09T06:23:37.06Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/14/78/0f68b93564b8c6b6987a0696c582ba2591a381ab2f733a501909e949f241/smart_open-7.6.1-py3-none-any.whl", hash = "sha256:b4de6aebef023aca91cc9fb372052e1343ba3f152de215bd22391a663e3ddd21", size = 64845, upload-time = "2026-05-09T06:23:35.386Z" },
-]
-
-[[package]]
-name = "smmap"
-version = "5.0.3"
-source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/1f/ea/49c993d6dfdd7338c9b1000a0f36817ed7ec84577ae2e52f890d1a4ff909/smmap-5.0.3.tar.gz", hash = "sha256:4d9debb8b99007ae47165abc08670bd74cb74b5227dda7f643eccc4e9eb5642c", size = 22506, upload-time = "2026-03-09T03:43:26.1Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/c1/d4/59e74daffcb57a07668852eeeb6035af9f32cbfd7a1d2511f17d2fe6a738/smmap-5.0.3-py3-none-any.whl", hash = "sha256:c106e05d5a61449cf6ba9a1e650227ecfb141590d2a98412103ff35d89fc7b2f", size = 24390, upload-time = "2026-03-09T03:43:24.361Z" },
 ]
 
 [[package]]
